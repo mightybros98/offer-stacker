@@ -104,14 +104,20 @@ Apply in this order and keep a running total:
 ### No-cost EMI
 
 "No-cost" means the platform gives an **upfront discount equal to the interest**, so the
-EMIs add up to the price. But the bank still charges:
+EMIs add up to the EMI price (A, defined below). But the bank still charges:
 
 - **18% GST on the interest component**, and
 - usually a **processing fee** (often ₹99–₹249) **+ 18% GST** on it.
 
-Because the EMIs add up to the price (A), the bank actually lends **less** than A: the
-amount financed is A minus the upfront discount. With monthly rate r = annual rate ÷ 12 and
-tenure n months:
+**A is the amount the EMIs actually add up to**: the "Pay ₹X" / EMI × tenure figure shown
+with the no-cost EMI. It is **not** always the listed price: an EMI-only bank discount or
+coupon can make it lower (e.g. price ₹1,64,900, but "₹26,650 × 6 = Pay ₹1,59,900"). If only
+the price and an EMI-only discount are given, A = price − that discount. Never use the
+listed price as A when the EMI total shown is different, and don't report a page's EMI
+figures as inconsistent because they don't match the listed price.
+
+The bank lends **less** than A: the amount financed is A minus the upfront discount. With
+monthly rate r = annual rate ÷ 12 and tenure n months:
 
 ```
 EMI = A ÷ n
@@ -119,9 +125,11 @@ k = r × (1+r)^n / ((1+r)^n − 1)        (EMI per ₹1 borrowed)
 Financed amount P = EMI ÷ k
 Interest (= upfront discount) = A − P
 True extra cost = 0.18 × Interest + processing fee × 1.18
+True total cost = A + fees (delivery / platform / protect-promise) + true extra cost
 ```
 
-Don't compute interest as an EMI on the full price A: that overstates it slightly.
+Don't compute interest as an EMI on A itself: that overstates it slightly. Do one
+calculation with the correct A; don't show alternative versions based on other readings.
 
 Also check whether the instant bank discount is allowed together with no-cost EMI, or
 only one of them. If the user didn't give the bank's rate, say the result is an estimate
@@ -186,3 +194,22 @@ the bank discount also changes because it's on the amount charged.
 - **True extra cost ≈ ₹372** → you actually pay **≈ ₹18,372**, not ₹18,000.
 
 If a full-swipe bank offer gives more than ₹372 off, paying in full is cheaper.
+
+## Worked example 3 — no-cost EMI below the listed price
+
+Flipkart iPhone. Price ₹1,64,900, Protect Promise Fee ₹299. No Cost EMI on HDFC credit card:
+"₹26,650 × 6 months, Pay ₹1,59,900". HDFC rate 16% p.a., processing fee ₹199. Separate offer:
+₹7,000 off on HDFC credit card, full payment only.
+
+- A = ₹1,59,900 (what the EMIs add up to, **not** ₹1,64,900), EMI = ₹26,650
+- r = 0.16 / 12, n = 6 → k ≈ 0.17453 → financed amount ≈ ₹26,650 ÷ 0.17453 ≈ ₹1,52,695.56
+- Interest ≈ ₹1,59,900 − ₹1,52,695.56 = ₹7,204.44
+- GST on interest: 18% × ₹7,204.44 = ₹1,296.80; processing fee with GST: ₹234.82
+- True extra cost ≈ ₹1,532 → **true total ≈ ₹1,61,731** (₹1,59,900 + ₹299 + ₹1,532)
+
+| Option | True cost |
+|---|---|
+| **Full payment, HDFC ₹7,000 off** ✅ | **₹1,58,199** (₹1,64,900 + ₹299 − ₹7,000) |
+| HDFC no-cost EMI, 6 months | ≈ ₹1,61,731 |
+
+Paying in full is ≈ ₹3,532 cheaper.
