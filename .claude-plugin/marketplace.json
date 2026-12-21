@@ -11,7 +11,7 @@
       "name": "offer-stacker",
       "source": "./",
       "description": "Real final price on Indian e-commerce after stacking coupons, exchange, bank offers, no-cost EMI and cashback.",
-      "version": "0.1.10"
+      "version": "0.1.11"
     }
   ]
 }

@@ -210,9 +210,12 @@ Every reply is **exactly one** of the templates below. Which one:
      minimum is shown.
 8. **Source** is exactly one of: `Chrome tab`, `server fetch`, `pasted offers`,
    `screenshot`. If the user pasted offers or sent a screenshot, use those and don't fetch
-   the page. After `server fetch` or `Chrome tab` you may add notes, only from this list,
-   joined with `; `: `bank offer terms didn't load`, `fees not shown`, `exchange needs a
-   pincode`. Never mention tools, permissions or errors.
+   the page. After `server fetch` or `Chrome tab`, add **every** note that applies and no
+   others, in this order, joined with `; `:
+   `bank offer terms didn't load` (a bank offer is missing any part: cap, minimum, card,
+   payment type); `fees not shown` (no fee of any kind on the page);
+   `exchange needs a pincode` (the page says exchange needs a pincode / isn't available at
+   this pincode). Never mention tools, permissions or errors.
 9. **Assumptions:** only assumptions that a number in the reply depends on, joined with
    `; `, in this order and wording:
    `EMI rate <Y>% p.a. (estimate)`; `processing fee ₹199 (estimate)`;
