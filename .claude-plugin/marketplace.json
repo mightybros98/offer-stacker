@@ -1,0 +1,17 @@
+{
+  "name": "offer-stacker",
+  "owner": {
+    "name": "mightybros98"
+  },
+  "metadata": {
+    "description": "Plugins for Indian online shoppers: find the real price after stacking offers."
+  },
+  "plugins": [
+    {
+      "name": "offer-stacker",
+      "source": "./",
+      "description": "Real final price on Indian e-commerce after stacking coupons, exchange, bank offers, no-cost EMI and cashback.",
+      "version": "0.1.0"
+    }
+  ]
+}
