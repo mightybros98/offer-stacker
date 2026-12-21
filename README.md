@@ -36,8 +36,8 @@ You can also just ask: *"What will I really pay for this? <link> I have an HDFC 
 
 ## How it gets prices
 
-You give a product link; the plugin opens that one page and reads the price, all offers,
-seller and rating itself:
+You give a product link; the plugin opens that one page and reads the price, all offers and
+seller itself:
 
 1. **Your Chrome tab** (with the Claude in Chrome extension) — most accurate: the full page,
    with offers for your login and pincode.

@@ -12,7 +12,7 @@ Input from the user: $ARGUMENTS
 2. Read the page yourself (skill Step 0): browser tab first, then a single server fetch, then
    ask for a paste/screenshot only if both fail.
 3. Show what you found: product + variant, price / MRP, all offers (cap, minimum, card type),
-   exchange, EMI, fees, seller, rating.
+   exchange, EMI, fees, seller.
 4. Ask in one message only what's still missing: cards owned, exchange (model + condition)
    or not, full payment or EMI, Prime / Flipkart Plus.
 5. Calculate with the skill's calculation order and output format: step table, pay-now

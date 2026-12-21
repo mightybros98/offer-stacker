@@ -50,7 +50,7 @@ Meesho / other)."* Then:
    something.
 7. **Show what you found** before calculating: product + selected variant, price / MRP,
    every offer (with cap, minimum, card type), exchange "up to" value, EMI options, fees,
-   seller, rating. Don't list product specs. Mark anything you couldn't read as "not found".
+   seller. Don't list product specs or ratings. Mark anything you couldn't read as "not found".
 8. Then ask **in one message, only what's missing**: cards owned (bank + credit/debit +
    co-branded), exchanging an old device (model + condition) or not, full payment or EMI
    (tenure), Prime / Flipkart Plus membership.
@@ -65,12 +65,11 @@ Meesho / other)."* Then:
 | Exchange | "With Exchange" option (needs pincode + device model) | "Buy with Exchange" (needs pincode + device model) |
 | EMI | "EMI options" / No Cost EMI card | "EMI options" / "No Cost EMI" |
 | Fees | delivery line in the buy box | delivery / platform / protect-promise fee — often only shown in the cart, so warn |
-| Seller | "Sold by" + "Fulfilled by Amazon" | seller name + rating + "Flipkart Assured" |
-| Ratings | star average + "N ratings" | star average + "N Ratings & M Reviews" |
+| Seller | "Sold by" + "Fulfilled by Amazon" | seller name + "Flipkart Assured" |
 | Variant | selected colour / size / storage near the title | selected colour / storage near the title |
 
 Meesho / other sites: look for the same things by label (price, MRP, offers/coupons,
-delivery, seller, rating, selected variant).
+delivery, seller, selected variant).
 
 ## Inputs to collect
 
