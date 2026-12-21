@@ -50,7 +50,7 @@ is optional and done by you. It never makes up offers.
 This repo is its own plugin marketplace. In Claude Code:
 
 ```
-/plugin marketplace add <github-user>/offer-stacker
+/plugin marketplace add mightybros98/offer-stacker
 /plugin install offer-stacker@offer-stacker
 ```
 
