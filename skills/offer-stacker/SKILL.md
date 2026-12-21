@@ -40,8 +40,8 @@ Meesho / other)."* Then:
       paste the "View all offers" section or attach a screenshot. Keep what you did get.
 3. **Only this one page.** Never crawl other pages, loop, retry aggressively, or try to get
    around blocks, CAPTCHAs, bot checks or logins.
-4. **Read-only in the browser.** You may click to expand offer cards, "View more offers",
-   "T&C" and specifications. **Never** click Buy Now, Add to Cart, Place Order, Subscribe,
+4. **Read-only in the browser.** You may click to expand offer cards, "View more offers"
+   and "T&C". **Never** click Buy Now, Add to Cart, Place Order, Subscribe,
    or enter payment, address or login details.
 5. **Login is the user's job, and optional.** Never ask for, type or store passwords, OTPs,
    card numbers or CVVs. If the user is logged out, mention once: *"Tip: log in and set your
@@ -50,7 +50,7 @@ Meesho / other)."* Then:
    something.
 7. **Show what you found** before calculating: product + selected variant, price / MRP,
    every offer (with cap, minimum, card type), exchange "up to" value, EMI options, fees,
-   seller, rating, key specs. Mark anything you couldn't read as "not found".
+   seller, rating. Don't list product specs. Mark anything you couldn't read as "not found".
 8. Then ask **in one message, only what's missing**: cards owned (bank + credit/debit +
    co-branded), exchanging an old device (model + condition) or not, full payment or EMI
    (tenure), Prime / Flipkart Plus membership.
@@ -67,10 +67,10 @@ Meesho / other)."* Then:
 | Fees | delivery line in the buy box | delivery / platform / protect-promise fee — often only shown in the cart, so warn |
 | Seller | "Sold by" + "Fulfilled by Amazon" | seller name + rating + "Flipkart Assured" |
 | Ratings | star average + "N ratings" | star average + "N Ratings & M Reviews" |
-| Specs | "Product details" / "Technical Details"; selected colour / RAM / storage | "Specifications"; selected variant |
+| Variant | selected colour / size / storage near the title | selected colour / storage near the title |
 
 Meesho / other sites: look for the same things by label (price, MRP, offers/coupons,
-delivery, seller, rating, product details).
+delivery, seller, rating, selected variant).
 
 ## Inputs to collect
 
