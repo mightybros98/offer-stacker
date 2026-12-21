@@ -291,8 +291,10 @@ Please share the product link (Amazon / Flipkart / Meesho / other).
   - **No Cost EMI:** `₹<EMI> × <n> months = ₹<total>; <card name, or "bank not shown">`;
     or `none shown`.
   - **Fees:** `<fee name> ₹X`, several joined with `; `; or `none shown`.
-  - **Seller:** `<seller name>`, plus `; Flipkart Assured` / `; Fulfilled by Amazon` if
-    shown.
+  - **Seller:** `<seller name>`, plus `; Flipkart Assured` / `; Fulfilled by Amazon` only
+    when that badge is shown next to the title, price or seller name. A badge that appears
+    only in a general section (e.g. "Shop with peace of mind", policies, footer) doesn't
+    count.
   - **MRP:** `₹X (Y% off)`, or `not found`.
 - If there are several bank offers, repeat the row as `Bank offer 1`, `Bank offer 2`, …
   in the order the page lists them. Same for `Coupon` and `Cashback`.
