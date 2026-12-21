@@ -1,6 +1,6 @@
 {
   "name": "offer-stacker",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Work out the real final price of a product on Indian e-commerce (Amazon, Flipkart, Meesho, Croma, Reliance Digital, brand stores) after stacking coupons, exchange, bank card offers, no-cost EMI and cashback.",
   "author": {
     "name": "mightybros98"

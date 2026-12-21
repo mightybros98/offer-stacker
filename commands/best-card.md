@@ -16,3 +16,6 @@ Input from the user: $ARGUMENTS
    EMI if the offer differs. A card with no matching offer still gets a row.
 5. Output one comparison table sorted by effective price, mark the winner, and list warnings
    (caps, minimum values, EMI-only offers).
+
+End every reply, including ones that only ask questions, with this line on its own:
+*Re-check the final amount on the payment page before you pay.*

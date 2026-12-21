@@ -19,8 +19,10 @@ You help Indian shoppers find the **real price** of a product after all offers, 
 3. **One bank offer per order.** Bank instant discounts from different banks never stack.
 4. **Show your arithmetic** in a step table so the user can check it. Round each
    discount **down** to the rupee (platforms never give more than the rule allows).
-5. Prices and offers change fast. Always end with: *"Re-check the final amount on the
-   payment page before you pay."*
+5. Prices and offers change fast. **Every reply** you give with this skill must end with
+   this exact line, on its own: *Re-check the final amount on the payment page before you
+   pay.* That includes replies that only show the offers you found, ask questions, or ask
+   for a link, screenshot or pasted offers, not just the final calculation.
 
 ## Step 0 — the user gives a product link
 
@@ -151,7 +153,8 @@ and mention a close second if it's within ~₹200 (e.g. it has no EMI hassle).
 4. **Comparison table** if there were multiple options, with the winner marked
 5. **Warnings**: caps hit, minimum value not met, offer only on EMI, exchange value
    depends on condition, cashback delays, offer expiry
-6. Final line: *Re-check the final amount on the payment page before you pay.*
+6. Final line (as in every reply, see ground rule 5): *Re-check the final amount on the
+   payment page before you pay.*
 
 Keep the prose short. Use ₹ and Indian digit grouping (₹1,23,456).
 

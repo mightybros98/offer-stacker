@@ -17,3 +17,6 @@ Input from the user: $ARGUMENTS
    or not, full payment or EMI, Prime / Flipkart Plus.
 5. Calculate with the skill's calculation order and output format: step table, pay-now
    price, effective price after cashback, savings, comparison of options, warnings.
+
+End every reply, including ones that only ask questions, with this line on its own:
+*Re-check the final amount on the payment page before you pay.*

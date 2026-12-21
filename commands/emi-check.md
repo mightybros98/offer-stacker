@@ -16,3 +16,6 @@ Input from the user: $ARGUMENTS
    processing fee + GST, **true total cost**, and the **true extra cost** over the price.
 5. Compare with paying in full using the best full-swipe bank offer on the same card (if one
    exists on the page) and say which is cheaper.
+
+End every reply, including ones that only ask questions, with this line on its own:
+*Re-check the final amount on the payment page before you pay.*
