@@ -50,7 +50,7 @@ Meesho / other)."* Then:
    something.
 7. **Show what you found** before calculating: product + selected variant, price / MRP,
    every offer (with cap, minimum, card type), exchange "up to" value, EMI options, fees,
-   seller. Don't list product specs or ratings. Mark anything you couldn't read as "not found".
+   seller name. Don't list product specs, product ratings or seller ratings. Mark anything you couldn't read as "not found".
 8. Then ask **in one message, only what's missing**: cards owned (bank + credit/debit +
    co-branded), exchanging an old device (model + condition) or not, full payment or EMI
    (tenure), Prime / Flipkart Plus membership.
