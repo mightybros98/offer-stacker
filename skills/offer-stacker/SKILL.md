@@ -248,13 +248,13 @@ Please share the product link (Amazon / Flipkart / Meesho / other).
 |---|---|
 | Selling price | <₹X> |
 | MRP | <₹X (Y% off)> |
-| Coupon | <coupon, or "none shown"> |
-| Bank offer | <bank, credit/debit, ₹ or %, cap, minimum, full payment / EMI / both> |
-| Cashback | <cashback offer, or "none shown"> |
-| Exchange | <up to ₹X, with any pincode note> |
-| No Cost EMI | <₹EMI × n months = ₹total, bank> |
-| Fees | <each fee and amount, or "none shown"> |
-| Seller | <seller name, plus "Flipkart Assured" / "Fulfilled by Amazon" if shown> |
+| Coupon | <coupon> |
+| Bank offer | <bank offer> |
+| Cashback | <cashback offer> |
+| Exchange | <exchange> |
+| No Cost EMI | <no-cost EMI> |
+| Fees | <fees> |
+| Seller | <seller> |
 
 ### What I need from you
 
@@ -266,12 +266,42 @@ Please share the product link (Amazon / Flipkart / Meesho / other).
 *Re-check the final amount on the payment page before you pay.*
 ```
 
+- Cell formats, exactly:
+  - **Coupon / Cashback:** `<₹X off / Y% off up to ₹Z / ₹X cashback / Y% cashback up to ₹Z>`
+    plus `; <card name>` if tied to a card; or `none shown`. Ignore coupons and offers for
+    other products (e.g. a coupon for an accessory or appliance).
+  - **Bank offer:** the parts that are shown, in this order, joined with `; `: amount
+    (`₹X off` or `Y% off`), card name, `cap ₹X`, `min ₹X`, `full payment only` /
+    `EMI only` / `full payment and EMI`. Then, if any part is missing:
+    `; not shown: ` + the missing parts from `bank, card type, cap, minimum, payment type`
+    in that order, joined with `, `. E.g.
+    `₹7,000 off; not shown: bank, card type, cap, minimum, payment type`.
+    If no bank offer is shown at all: `none shown`.
+  - **Exchange:** `up to ₹X`, plus `; needs a delivery pincode` if the page says so; or
+    `none shown`.
+  - **No Cost EMI:** `₹<EMI> × <n> months = ₹<total>; <card name, or "bank not shown">`;
+    or `none shown`.
+  - **Fees:** `<fee name> ₹X`, several joined with `; `; or `none shown`.
+  - **Seller:** `<seller name>`, plus `; Flipkart Assured` / `; Fulfilled by Amazon` if
+    shown.
+  - **MRP:** `₹X (Y% off)`, or `not found`.
 - If there are several bank offers, repeat the row as `Bank offer 1`, `Bank offer 2`, …
   in the order the page lists them. Same for `Coupon` and `Cashback`.
-- Questions: only what's missing, in this order: offer terms that couldn't be read (ask
-  for a paste or screenshot); cards owned; exchange; full payment or EMI (tenure);
-  for an EMI check, the bank's interest rate and processing fee if known;
-  Prime / Flipkart Plus. Number them from 1 with no gaps.
+- Questions: only the ones that apply, in this order, with exactly this wording, numbered
+  from 1 with no gaps:
+  1. Offer terms not shown (Bank offer row has `not shown:`): `Please paste the "View all
+     offers" section with each offer's T&C, or attach a screenshot.`
+  2. Cards not given: `Which cards do you have? Give the bank, credit or debit, and any
+     co-branded card (e.g. Flipkart Axis credit).`
+  3. Exchange not answered and an exchange offer is shown: `Are you exchanging an old
+     device? If yes, give the model and its condition.` If the Exchange row says
+     `needs a delivery pincode`, end it with ` and your delivery pincode.` instead of `.`
+  4. Payment method not given: `Will you pay in full or by EMI? If EMI, for how many
+     months?`
+  5. EMI check only, rate or fee not given: `If you know them, what are the bank's EMI
+     interest rate and processing fee?`
+  6. Membership not given: Flipkart `Do you have Flipkart Plus?`; Amazon `Do you have
+     Prime?`; other sites: skip.
 - Include the **Tip** line only when you know the user is logged out or no pincode is set;
   otherwise leave it out (the one optional line in any template).
 
