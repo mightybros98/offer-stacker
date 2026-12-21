@@ -10,16 +10,19 @@ Works with Amazon.in, Flipkart, Meesho, Croma, Reliance Digital and brand stores
 
 | Command | What it does |
 |---|---|
-| `/offer-stack <link> [cards] [exchange]` | Real pay-now and effective price, step by step |
-| `/best-card <link> <your cards>` | Compares every card you own and picks the cheapest |
-| `/emi-check <link or price> [months]` | Shows the hidden GST and fees in "no-cost" EMI |
+| `/offer-stacker:offer-stack <link> [cards] [exchange]` | Real pay-now and effective price, step by step |
+| `/offer-stacker:best-card <link> <your cards>` | Compares every card you own and picks the cheapest |
+| `/offer-stacker:emi-check <link or price> [months]` | Shows the hidden GST and fees in "no-cost" EMI |
+
+Commands from an installed plugin start with the plugin's name, so type `/offer-stacker:offer-stack`, not
+`/offer-stack`.
 
 You can also just ask: *"What will I really pay for this? <link> I have an HDFC credit card."*
 
 ### Example
 
 ```
-/offer-stack https://www.flipkart.com/... HDFC credit card, exchanging old phone worth ₹3,000
+/offer-stacker:offer-stack https://www.flipkart.com/... HDFC credit card, exchanging old phone worth ₹3,000
 ```
 
 | Step | Amount | Running total |
