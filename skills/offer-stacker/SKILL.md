@@ -74,6 +74,15 @@ If the user hasn't given one, reply with **Template A** and stop. Then:
 | Seller | "Sold by" + "Fulfilled by Amazon" | seller name + "Flipkart Assured" |
 | Variant | selected colour / size / storage near the title | selected colour / storage near the title |
 
+**Which price is which:**
+- **Selling price** = the main listed price **before** any bank offer, coupon or exchange
+  (on Flipkart, the big price in the price block; on Amazon, the main price).
+- **Never** use a price labelled "Buy at", "Lowest price for you", "Price with offers",
+  "Effective price" or "after bank offer" as the selling price or MRP: it already has
+  offers taken off, and using it would count them twice. Don't list it anywhere.
+- **MRP** = only a price labelled "MRP" / "M.R.P." or shown struck through. If there is
+  none, MRP is `not found`; never treat the selling price as the MRP.
+
 Meesho / other sites: look for the same things by label (price, MRP, offers/coupons,
 delivery, seller, selected variant).
 
